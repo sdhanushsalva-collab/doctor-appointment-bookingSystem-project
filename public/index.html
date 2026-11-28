@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareClinic – Doctor Appointments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">+</span>
+        <span>CareClinic</span>
+      </div>
+      <nav>
+        <a href="#book">Book appointment</a>
+        <a href="#appointments">My appointments</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h1>Book a doctor’s appointment</h1>
+      <p>Choose a doctor, pick an open time, and add the patient’s details.</p>
+    </section>
+
+    <section id="book" class="booking">
+      <!-- Step 1: Doctors -->
+      <div class="panel">
+        <h2><span class="step">1</span> Choose a doctor</h2>
+        <input type="text" id="search" placeholder="Search by name or specialty" />
+        <ul id="doctorList" class="doctor-list"></ul>
+      </div>
+
+      <!-- Step 2 & 3: Slot + patient details -->
+      <div class="panel">
+        <h2><span class="step">2</span> Pick a date and time</h2>
+        <p id="selectedDoctor" class="hint">Select a doctor to see available times.</p>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" disabled />
+
+        <div id="slots" class="slots"></div>
+
+        <h2 class="mt"><span class="step">3</span> Patient details</h2>
+        <form id="bookingForm" novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="name">Full name *</label>
+              <input type="text" id="name" required />
+            </div>
+            <div class="field small">
+              <label for="age">Age *</label>
+              <input type="number" id="age" min="0" max="120" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="gender">Gender *</label>
+              <select id="gender" required>
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" maxlength="10" placeholder="10-digit number" required />
+            </div>
+          </div>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Optional" />
+
+          <label for="reason">Reason for visit</label>
+          <textarea id="reason" rows="3" placeholder="Briefly describe the problem (optional)"></textarea>
+
+          <div id="summary" class="summary hidden"></div>
+          <p id="formMessage" class="message"></p>
+
+          <button type="submit" id="bookBtn" disabled>Book appointment</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Appointments list -->
+    <section id="appointments" class="panel">
+      <h2>My appointments</h2>
+      <div id="appointmentList"></div>
+    </section>
+  </main>
+
+  <footer class="container footer">CareClinic Appointment System</footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

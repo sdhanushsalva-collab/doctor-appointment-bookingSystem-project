@@ -1,0 +1,14 @@
+[
+  { "id": 1, "name": "Dr. Ananya Rao", "specialty": "Cardiologist", "experience": 12, "fee": 600, "days": [1, 2, 3, 4, 5],
+    "slots": ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "14:00", "14:30", "15:00", "15:30"] },
+  { "id": 2, "name": "Dr. Rahul Verma", "specialty": "Dermatologist", "experience": 8, "fee": 450, "days": [1, 3, 5, 6],
+    "slots": ["10:00", "10:30", "11:00", "11:30", "12:00", "16:00", "16:30", "17:00"] },
+  { "id": 3, "name": "Dr. Meera Iyer", "specialty": "Pediatrician", "experience": 15, "fee": 500, "days": [1, 2, 3, 4, 5, 6],
+    "slots": ["09:00", "09:30", "10:00", "10:30", "11:00", "15:00", "15:30", "16:00"] },
+  { "id": 4, "name": "Dr. Karthik Reddy", "specialty": "Orthopedic", "experience": 10, "fee": 550, "days": [2, 4, 6],
+    "slots": ["11:00", "11:30", "12:00", "12:30", "17:00", "17:30", "18:00"] },
+  { "id": 5, "name": "Dr. Sneha Patel", "specialty": "General Physician", "experience": 6, "fee": 300, "days": [1, 2, 3, 4, 5, 6],
+    "slots": ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00", "18:00", "18:30", "19:00"] },
+  { "id": 6, "name": "Dr. Arjun Nair", "specialty": "Neurologist", "experience": 14, "fee": 700, "days": [1, 3, 5],
+    "slots": ["10:00", "10:45", "11:30", "14:00", "14:45", "15:30"] }
+]
